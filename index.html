@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>MD. NAIM MAHMUD — Networking · MikroTik · IT Support</title>
+    <meta
+      name="description"
+      content="Portfolio of MD. NAIM MAHMUD — Networking, MikroTik and IT Support. MikroTik certified (MTCNA, MTCRE, MTCSE)."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      property="og:title"
+      content="MD. NAIM MAHMUD — Networking · MikroTik · IT Support"
+    />
+    <meta
+      property="og:description"
+      content="Portfolio, experience, projects and contact."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0a0c10" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="i-router" viewBox="0 0 24 24">
+          <rect x="2" y="14" width="20" height="8" rx="2" />
+          <path
+            d="M6.01 18H6M10.01 18H10M15 10v4M17.84 7.17a4 4 0 0 0-5.66 0M20.66 4.34a8 8 0 0 0-11.31 0"
+          />
+        </symbol>
+        <symbol id="i-server" viewBox="0 0 24 24">
+          <rect x="2" y="2" width="20" height="8" rx="2" />
+          <rect x="2" y="14" width="20" height="8" rx="2" />
+          <path d="M6 6h.01M6 18h.01" />
+        </symbol>
+        <symbol id="i-globe" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10" />
+          <path
+            d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+          />
+        </symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+        </symbol>
+        <symbol id="i-activity" viewBox="0 0 24 24">
+          <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+        </symbol>
+        <symbol id="i-terminal" viewBox="0 0 24 24">
+          <path d="M4 17l6-6-6-6M12 19h8" />
+        </symbol>
+        <symbol id="i-network" viewBox="0 0 24 24">
+          <rect x="16" y="16" width="6" height="6" rx="1" />
+          <rect x="2" y="16" width="6" height="6" rx="1" />
+          <rect x="9" y="2" width="6" height="6" rx="1" />
+          <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8" />
+        </symbol>
+        <symbol id="i-wifi" viewBox="0 0 24 24">
+          <path
+            d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"
+          />
+        </symbol>
+        <symbol id="i-layers" viewBox="0 0 24 24">
+          <path d="M12 2L2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+        </symbol>
+        <symbol id="i-download" viewBox="0 0 24 24">
+          <path
+            d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"
+          />
+        </symbol>
+        <symbol id="i-github" viewBox="0 0 24 24">
+          <path
+            d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4M9 18c-4.51 2-5-2-7-2"
+          />
+        </symbol>
+        <symbol id="i-facebook" viewBox="0 0 24 24">
+          <path
+            d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+          />
+        </symbol>
+        <symbol id="i-monitor" viewBox="0 0 24 24">
+          <rect x="2" y="3" width="20" height="14" rx="2" />
+          <path d="M8 21h8M12 17v4" />
+        </symbol>
+        <symbol id="i-wrench" viewBox="0 0 24 24">
+          <path
+            d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+          />
+        </symbol>
+        <symbol id="i-wallet" viewBox="0 0 24 24">
+          <path
+            d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"
+          />
+        </symbol>
+        <symbol id="i-eye" viewBox="0 0 24 24">
+          <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z" />
+          <circle cx="12" cy="12" r="3" />
+        </symbol>
+      </defs>
+    </svg>
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div id="bar"></div>
+    <header>
+      <div class="wrap nav">
+        <a class="logo" href="#top"><b>NM</b>MD. NAIM MAHMUD</a>
+        <nav id="nav" aria-label="Main">
+          <ul class="mono">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certs">Certs</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="tools">
+          <a
+            class="btn"
+            href="assets/resume/resume.pdf"
+            download
+            aria-label="Download CV"
+            ><svg class="i" aria-hidden="true"><use href="#i-download" /></svg
+            >CV</a
+          >
+          <a class="btn p hide-m" href="#contact">Contact me</a>
+          <button class="btn ico" id="menu" aria-label="Menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section id="hero">
+        <div class="wrap">
+          <div class="hero">
+            <div>
+              <span class="status mono"
+                ><i class="dot"></i>Open to opportunities</span
+              >
+              <h1>MD. NAIM MAHMUD</h1>
+              <div class="tag">
+                <span class="pr">&gt;</span
+                ><span id="tw"
+                  >Building reliable things. Connecting what’s next.</span
+                ><i class="cur"></i>
+              </div>
+              <p class="lead" style="margin: 20px 0 0">
+                Aspiring IT Professional specializing in Networking, MikroTik,
+                and Technical Support.
+              </p>
+              <div class="cta">
+                <a class="btn p" href="#projects">Explore my work ↘</a
+                ><a class="btn" href="#resume">Download CV</a>
+              </div>
+              <div class="tools">
+                <a
+                  class="btn ico"
+                  href="https://facebook.com/contact.naimmahmud"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Facebook"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-facebook" /></svg></a
+                ><a
+                  class="btn ico"
+                  href="https://github.com/NaimOnGithub"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-github" /></svg
+                ></a>
+              </div>
+            </div>
+            <div class="photo rv">
+              <span class="mono">Add your photo</span>
+              <span class="fl" style="top: -22px; left: -18px"
+                ><svg class="i"><use href="#i-router" /></svg
+              ></span>
+              <span
+                class="fl"
+                style="top: 18%; right: -18px; animation-delay: -1.2s"
+                ><svg class="i"><use href="#i-wifi" /></svg
+              ></span>
+              <span
+                class="fl"
+                style="bottom: 22%; left: -18px; animation-delay: -2.4s"
+                ><svg class="i"><use href="#i-server" /></svg
+              ></span>
+              <span
+                class="fl"
+                style="bottom: -22px; right: 12%; animation-delay: -3.6s"
+                ><svg class="i"><use href="#i-network" /></svg
+              ></span>
+            </div>
+          </div>
+          <div class="stats rv">
+            <div class="stat">
+              <b data-n="3">0</b><span class="mono">Months of training</span>
+            </div>
+            <div class="stat">
+              <b data-n="4">0</b><span class="mono">Projects</span>
+            </div>
+            <div class="stat">
+              <b data-n="5" data-s="+">0</b
+              ><span class="mono">Certifications</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="wrap">
+          <div class="eyebrow mono">01 Profile</div>
+          <h2 class="rv">Networking-focused. Always learning.</h2>
+          <div class="about rv">
+            <div>
+              <p>
+                I’m <b>MD. NAIM MAHMUD</b>, an aspiring IT Professional with an
+                academic background in Computer Science &amp; Technology.
+              </p>
+              <p style="color: var(--mute); font-size: 1.05rem">
+                I hold MikroTik vendor certifications and have developed
+                practical knowledge of network configuration, routing,
+                troubleshooting, and ISP technologies.
+              </p>
+              <p style="color: var(--mute); font-size: 1.05rem">
+                I’m passionate about exploring new technologies, solving
+                technical challenges, and continuously improving my skills.
+              </p>
+            </div>
+            <div class="side">
+              <div class="card a">
+                <div class="mono sl">Career goal</div>
+                <div class="val">Network Security Engineer</div>
+              </div>
+              <div class="card">
+                <div class="mono sl">MikroTik certified</div>
+                <div class="chips">
+                  <span class="chip ac">MTCNA</span
+                  ><span class="chip ac">MTCRE</span
+                  ><span class="chip ac">MTCSE</span>
+                </div>
+              </div>
+              <div class="card">
+                <div class="mono sl">Focus areas</div>
+                <div class="chips">
+                  <span class="chip">Networking</span
+                  ><span class="chip">IT Support</span
+                  ><span class="chip">Cybersecurity</span>
+                </div>
+              </div>
+              <div class="mono motto">Learn. Build. Improve.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="wrap">
+          <div class="eyebrow mono">02 Technical expertise</div>
+          <h2 class="rv">Technical skills.</h2>
+          <div class="skills">
+            <div class="card sk rv">
+              <div class="sh">
+                <span class="ib"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-network" /></svg></span
+                ><span class="mono">01</span>
+              </div>
+              <h3>Networking &amp; Routing</h3>
+              <ul>
+                <li>TCP/IP, OSI Model &amp; IP Subnetting</li>
+                <li>Static Routing, Default Routing &amp; OSPF</li>
+                <li>Basic BGP, VLAN &amp; Inter-VLAN Routing</li>
+                <li>DHCP, DNS, NAT &amp; PPPoE</li>
+                <li>LAN/WAN Configuration</li>
+              </ul>
+            </div>
+            <div class="card sk rv">
+              <div class="sh">
+                <span class="ib"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-router" /></svg></span
+                ><span class="mono">02</span>
+              </div>
+              <h3>MikroTik &amp; RouterOS</h3>
+              <ul>
+                <li>RouterOS Configuration &amp; Winbox</li>
+                <li>Firewall Filter, Address Lists &amp; NAT</li>
+                <li>Simple Queue, PCQ &amp; Bandwidth Management</li>
+                <li>PPPoE, DHCP &amp; Hotspot Configuration</li>
+                <li>Backup, Restore &amp; Scheduled Backup</li>
+                <li>Torch, Traffic Monitoring &amp; Troubleshooting</li>
+              </ul>
+            </div>
+            <div class="card sk rv">
+              <div class="sh">
+                <span class="ib"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-globe" /></svg></span
+                ><span class="mono">03</span>
+              </div>
+              <h3>ISP &amp; FTTH Technology</h3>
+              <ul>
+                <li>FTTH &amp; GPON Fundamentals</li>
+                <li>OLT/ONU Configuration &amp; Provisioning</li>
+                <li>Optical Power Testing (RX/TX)</li>
+                <li>Fiber Optic Splicing Fundamentals</li>
+                <li>ONU &amp; Home Router Configuration</li>
+                <li>Internet, BDIX &amp; VLAN Concepts</li>
+              </ul>
+            </div>
+            <div class="card sk rv">
+              <div class="sh">
+                <span class="ib"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-activity" /></svg></span
+                ><span class="mono">04</span>
+              </div>
+              <h3>Network Troubleshooting</h3>
+              <ul>
+                <li>Connectivity, Latency &amp; Packet Loss Diagnosis</li>
+                <li>IP, DNS &amp; Gateway Troubleshooting</li>
+                <li>Ping, Traceroute &amp; Network Analysis</li>
+                <li>LAN Cable Crimping &amp; Testing</li>
+                <li>Network Monitoring &amp; Problem Solving</li>
+              </ul>
+            </div>
+            <div class="card sk rv">
+              <div class="sh">
+                <span class="ib"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-monitor" /></svg></span
+                ><span class="mono">05</span>
+              </div>
+              <h3>IT Support &amp; System Administration</h3>
+              <ul>
+                <li>Windows Installation &amp; Troubleshooting</li>
+                <li>PC Hardware Assembly &amp; Maintenance</li>
+                <li>Software Installation &amp; Configuration</li>
+                <li>Remote Support using AnyDesk</li>
+                <li>Microsoft Office &amp; Google Workspace</li>
+              </ul>
+            </div>
+            <div class="card sk rv">
+              <div class="sh">
+                <span class="ib"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-wrench" /></svg></span
+                ><span class="mono">06</span>
+              </div>
+              <h3>Tools &amp; Technologies</h3>
+              <ul>
+                <li>MikroTik Winbox</li>
+                <li>Cisco Packet Tracer</li>
+                <li>Visual Studio Code</li>
+                <li>Git &amp; GitHub</li>
+                <li>ChatGPT, Google Gemini &amp; AI Productivity Tools</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience">
+        <div class="wrap">
+          <div class="eyebrow mono">03 Career timeline</div>
+          <h2 class="rv">Professional experience.</h2>
+          <div class="tl rv">
+            <div>
+              <div class="mono" style="color: var(--acc)">
+                October 2026 — December 2026
+              </div>
+            </div>
+            <div>
+              <h3>Trainee</h3>
+              <div class="co">One Sky Information Technology</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="wrap">
+          <div class="eyebrow mono">04 Selected work</div>
+          <h2 class="rv">Projects.</h2>
+          <div class="projects">
+            <article class="card proj rv" data-demo="" data-github="">
+              <div class="sh">
+                <span class="ib"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-network" /></svg></span
+                ><span class="mono">01</span>
+              </div>
+              <h3>Enterprise Network Design &amp; Implementation</h3>
+              <p>
+                Planning, design and implementation of an enterprise network
+                infrastructure.
+              </p>
+              <div class="chips">
+                <span class="chip">Network Design</span
+                ><span class="chip">Implementation</span
+                ><span class="chip">Enterprise Networking</span>
+              </div>
+            </article>
+            <article class="card proj rv" data-demo="" data-github="">
+              <div class="sh">
+                <span class="ib"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-router" /></svg></span
+                ><span class="mono">02</span>
+              </div>
+              <h3>MikroTik Network Configuration &amp; Management</h3>
+              <p>
+                Configuration and management of MikroTik routers using RouterOS.
+              </p>
+              <div class="chips">
+                <span class="chip">MikroTik</span
+                ><span class="chip">RouterOS</span
+                ><span class="chip">Network Management</span>
+              </div>
+            </article>
+            <article class="card proj rv" data-demo="" data-github="">
+              <div class="sh">
+                <span class="ib"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-globe" /></svg></span
+                ><span class="mono">03</span>
+              </div>
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                A responsive personal website presenting my profile, skills,
+                certifications and contact details.
+              </p>
+              <div class="chips">
+                <span class="chip">HTML</span><span class="chip">CSS</span
+                ><span class="chip">JavaScript</span>
+              </div>
+            </article>
+            <article class="card proj rv" data-demo="" data-github="">
+              <div class="sh">
+                <span class="ib"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-wallet" /></svg></span
+                ><span class="mono">04</span>
+              </div>
+              <h3>N Spendly – Personal Expense Management App</h3>
+              <p>
+                A personal expense management application for tracking and
+                organizing everyday spending.
+              </p>
+              <div class="chips">
+                <span class="chip">Expense Tracking</span
+                ><span class="chip">Personal Finance</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="certs">
+        <div class="wrap">
+          <div class="eyebrow mono">05 Verified credentials</div>
+          <h2 class="rv">Certifications.</h2>
+          <div class="certs">
+            <article class="card ccard rv" data-cert="assets/certs/cert1.jpg">
+              <div class="badge mono">Image</div>
+              <div class="mono" style="color: var(--mute)">DD Mon 202X</div>
+              <h3>MikroTik Certified Network Associate (MTCNA)</h3>
+              <span class="mono" style="color: var(--acc)">MikroTik</span>
+              <div class="cact">
+                <button type="button" class="btn pv" data-pv>
+                  <svg class="i" aria-hidden="true"><use href="#i-eye" /></svg
+                  >Preview</button
+                ><a class="mono" href="#" style="color: var(--mute)"
+                  >Verify ↗</a
+                >
+              </div>
+            </article>
+            <article class="card ccard rv" data-cert="assets/certs/cert2.jpg">
+              <div class="badge mono">Image</div>
+              <div class="mono" style="color: var(--mute)">DD Mon 202X</div>
+              <h3>MikroTik Certified Routing Engineer (MTCRE)</h3>
+              <span class="mono" style="color: var(--acc)">MikroTik</span>
+              <div class="cact">
+                <button type="button" class="btn pv" data-pv>
+                  <svg class="i" aria-hidden="true"><use href="#i-eye" /></svg
+                  >Preview</button
+                ><a class="mono" href="#" style="color: var(--mute)"
+                  >Verify ↗</a
+                >
+              </div>
+            </article>
+            <article class="card ccard rv" data-cert="assets/certs/cert3.jpg">
+              <div class="badge mono">Image</div>
+              <div class="mono" style="color: var(--mute)">DD Mon 202X</div>
+              <h3>MikroTik Certified Security Engineer (MTCSE)</h3>
+              <span class="mono" style="color: var(--acc)">MikroTik</span>
+              <div class="cact">
+                <button type="button" class="btn pv" data-pv>
+                  <svg class="i" aria-hidden="true"><use href="#i-eye" /></svg
+                  >Preview</button
+                ><a class="mono" href="#" style="color: var(--mute)"
+                  >Verify ↗</a
+                >
+              </div>
+            </article>
+            <article class="card ccard rv" data-cert="assets/certs/cert4.jpg">
+              <div class="badge mono">Image</div>
+              <div class="mono" style="color: var(--mute)">DD Mon 202X</div>
+              <h3>Fourth Certification</h3>
+              <span class="mono" style="color: var(--acc)">Issuer</span>
+              <div class="cact">
+                <button type="button" class="btn pv" data-pv>
+                  <svg class="i" aria-hidden="true"><use href="#i-eye" /></svg
+                  >Preview</button
+                ><a class="mono" href="#" style="color: var(--mute)"
+                  >Verify ↗</a
+                >
+              </div>
+            </article>
+            <article class="card ccard rv" data-cert="assets/certs/cert5.jpg">
+              <div class="badge mono">Image</div>
+              <div class="mono" style="color: var(--mute)">DD Mon 202X</div>
+              <h3>Fifth Certification</h3>
+              <span class="mono" style="color: var(--acc)">Issuer</span>
+              <div class="cact">
+                <button type="button" class="btn pv" data-pv>
+                  <svg class="i" aria-hidden="true"><use href="#i-eye" /></svg
+                  >Preview</button
+                ><a class="mono" href="#" style="color: var(--mute)"
+                  >Verify ↗</a
+                >
+              </div>
+            </article>
+            <article class="card ccard rv" data-cert="assets/certs/cert6.jpg">
+              <div class="badge mono">Image</div>
+              <div class="mono" style="color: var(--mute)">DD Mon 202X</div>
+              <h3>Sixth Certification</h3>
+              <span class="mono" style="color: var(--acc)">Issuer</span>
+              <div class="cact">
+                <button type="button" class="btn pv" data-pv>
+                  <svg class="i" aria-hidden="true"><use href="#i-eye" /></svg
+                  >Preview</button
+                ><a class="mono" href="#" style="color: var(--mute)"
+                  >Verify ↗</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="resume">
+        <div class="wrap">
+          <div class="eyebrow mono">06 Curriculum vitae</div>
+          <div class="card cv rv">
+            <div>
+              <h3 style="margin: 0 0 4px">Resume of MD. NAIM MAHMUD</h3>
+              <span class="mono" style="color: var(--mute)"
+                >Updated Dec 2026</span
+              >
+            </div>
+            <div class="cta" style="margin: 0">
+              <a
+                class="btn"
+                href="assets/resume/resume.pdf"
+                target="_blank"
+                rel="noopener"
+                >Preview PDF</a
+              ><a class="btn p" href="assets/resume/resume.pdf" download
+                >Download CV</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="wrap">
+          <div class="eyebrow mono">07 Direct contact</div>
+          <h2 class="rv">Get in touch.</h2>
+          <p class="lead">
+            For roles, collaboration or a technical conversation, send a
+            message.
+          </p>
+          <div class="contact rv">
+            <div>
+              <div
+                class="card"
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  gap: 12px;
+                  flex-wrap: wrap;
+                "
+              >
+                <div>
+                  <div class="mono" style="color: var(--mute)">Email</div>
+                  <span id="mail">mdnaimmahmudofficial@gmail.com</span>
+                </div>
+                <button class="btn" id="copy" type="button">Copy</button>
+              </div>
+              <div class="mono plabel">Profiles</div>
+              <div class="plist">
+                <a
+                  class="card plink"
+                  href="https://facebook.com/contact.naimmahmud"
+                  target="_blank"
+                  rel="noopener"
+                  ><span class="ib"
+                    ><svg class="i" aria-hidden="true">
+                      <use href="#i-facebook" /></svg></span
+                  ><span><b>Facebook</b></span
+                  ><span class="arr">↗</span></a
+                ><a
+                  class="card plink"
+                  href="https://github.com/NaimOnGithub"
+                  target="_blank"
+                  rel="noopener"
+                  ><span class="ib"
+                    ><svg class="i" aria-hidden="true">
+                      <use href="#i-github" /></svg></span
+                  ><span><b>GitHub</b></span
+                  ><span class="arr">↗</span></a
+                >
+              </div>
+            </div>
+            <form id="f" class="card">
+              <div class="two">
+                <label class="mono"
+                  >Name *<input
+                    id="n"
+                    required
+                    placeholder="Your full name" /></label
+                ><label class="mono"
+                  >Email *<input
+                    id="e"
+                    type="email"
+                    required
+                    placeholder="you@company.com"
+                /></label>
+              </div>
+              <label class="mono"
+                >Subject<input id="s" placeholder="Role inquiry or project"
+              /></label>
+              <label class="mono"
+                >Message *<textarea
+                  id="m"
+                  rows="5"
+                  required
+                  placeholder="Write your message…"
+                ></textarea>
+              </label>
+              <button class="btn p" type="submit">Send message ➤</button>
+              <p
+                id="ok"
+                class="mono"
+                style="color: var(--acc); margin: 12px 0 0"
+                role="status"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="analytics">
+        <div class="wrap">
+          <div class="eyebrow mono">08 Capability analytics</div>
+          <h2 class="rv">Skills overview.</h2>
+          <p class="lead">Self-assessed on a 0–100 scale.</p>
+          <div class="charts">
+            <div class="card gcard rv">
+              <span class="mono" style="color: var(--acc)">Fig. 01</span>
+              <h3>Competency radar</h3>
+              <div id="g1"></div>
+            </div>
+            <div class="card gcard rv">
+              <span class="mono" style="color: var(--acc)">Fig. 02</span>
+              <h3>Tool proficiency</h3>
+              <div id="g2"></div>
+            </div>
+            <div class="card gcard rv">
+              <span class="mono" style="color: var(--acc)">Fig. 03</span>
+              <h3>Growth trajectory</h3>
+              <div id="g3"></div>
+            </div>
+            <div class="card gcard rv">
+              <span class="mono" style="color: var(--acc)">Fig. 04</span>
+              <h3>Operational focus</h3>
+              <div id="g4"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="live">
+        <div class="wrap">
+          <div class="eyebrow mono">09 Live connection test</div>
+          <h2 class="rv">Live latency.</h2>
+          <div class="ping rv">
+            <div class="pg">
+              <div>
+                <span class="mono" style="color: var(--mute)"
+                  >Current latency</span
+                >
+                <div class="big"><b id="pv">--</b><span>ms</span></div>
+                <span class="status mono"
+                  ><i class="dot"></i><span id="pt">Measuring…</span></span
+                >
+              </div>
+              <div class="pstats">
+                <div><span class="mono">Min</span><b id="pmin">--</b></div>
+                <div><span class="mono">Avg</span><b id="pavg">--</b></div>
+                <div><span class="mono">Max</span><b id="pmax">--</b></div>
+                <div><span class="mono">Jitter</span><b id="pjit">--</b></div>
+                <div><span class="mono">Loss</span><b id="ploss">0%</b></div>
+              </div>
+            </div>
+            <canvas id="pc" aria-label="Latency graph"></canvas>
+            <pre id="pl" class="plog" aria-hidden="true"></pre>
+            <div class="pinfo mono" id="pi"></div>
+          </div>
+          <p class="note">
+            Measured with HTTP requests from your browser to this site, so it
+            reflects your connection plus the distance to the server. It is not
+            an ICMP ping.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div class="wrap">
+      <footer>
+        <span class="mono">© 2026 MD. NAIM MAHMUD. All rights reserved.</span
+        ><a class="mono" href="#top">Back to top ↑</a>
+      </footer>
+    </div>
+
+    <div
+      id="lb"
+      class="lb"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-label="Certificate preview"
+    >
+      <button type="button" class="btn ico lbc" aria-label="Close preview">
+        ✕
+      </button>
+      <div class="lbx">
+        <img id="lbi" alt="" />
+        <p id="lbm" class="mono"></p>
+      </div>
+    </div>
+
+    <noscript
+      ><style>
+        .rv {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      </style></noscript
+    >
+    <script src="js/script.js"></script>
+  </body>
+</html>
