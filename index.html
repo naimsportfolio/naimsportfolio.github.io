@@ -21,6 +21,9 @@
     />
     <meta property="og:type" content="website" />
     <meta name="theme-color" content="#0a0c10" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -111,7 +114,7 @@
     <div id="bar"></div>
     <header>
       <div class="wrap nav">
-        <a class="logo" href="#top"><b>NM</b>MD. NAIM MAHMUD</a>
+        <a class="logo" href="#top"><b>N</b>MD. NAIM MAHMUD</a>
         <nav id="nav" aria-label="Main">
           <ul class="mono">
             <li><a href="#about">About</a></li>
@@ -145,6 +148,7 @@
               <span class="status mono"
                 ><i class="dot"></i>Open to opportunities</span
               >
+              <div class="hi mono">Hi, I’m</div>
               <h1>MD. NAIM MAHMUD</h1>
               <div class="tag">
                 <span class="pr">&gt;</span
@@ -176,7 +180,14 @@
                   rel="noopener"
                   aria-label="GitHub"
                   ><svg class="i" aria-hidden="true">
-                    <use href="#i-github" /></svg
+                    <use href="#i-github" /></svg></a
+                ><a
+                  class="btn ico"
+                  href="#tools"
+                  aria-label="Tools &amp; extras"
+                  title="Tools &amp; extras"
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#i-terminal" /></svg
                 ></a>
               </div>
             </div>
@@ -212,6 +223,37 @@
             <div class="stat">
               <b data-n="5" data-s="+">0</b
               ><span class="mono">Certifications</span>
+            </div>
+          </div>
+          <div class="tools-strip rv">
+            <span class="mono">Tools &amp; technologies</span>
+            <div class="mq">
+              <div class="mt">
+                <div>
+                  <span class="it">MikroTik RouterOS</span
+                  ><span class="it">Winbox</span
+                  ><span class="it">Cisco Packet Tracer</span
+                  ><span class="it">OSPF</span><span class="it">BGP</span
+                  ><span class="it">VLAN</span><span class="it">PPPoE</span
+                  ><span class="it">NAT</span><span class="it">GPON / FTTH</span
+                  ><span class="it">OLT / ONU</span
+                  ><span class="it">AnyDesk</span
+                  ><span class="it">Git &amp; GitHub</span
+                  ><span class="it">Visual Studio Code</span>
+                </div>
+                <div aria-hidden="true">
+                  <span class="it">MikroTik RouterOS</span
+                  ><span class="it">Winbox</span
+                  ><span class="it">Cisco Packet Tracer</span
+                  ><span class="it">OSPF</span><span class="it">BGP</span
+                  ><span class="it">VLAN</span><span class="it">PPPoE</span
+                  ><span class="it">NAT</span><span class="it">GPON / FTTH</span
+                  ><span class="it">OLT / ONU</span
+                  ><span class="it">AnyDesk</span
+                  ><span class="it">Git &amp; GitHub</span
+                  ><span class="it">Visual Studio Code</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -386,6 +428,41 @@
               <div class="co">One Sky Information Technology</div>
             </div>
           </div>
+          <div class="tl rv">
+            <div>
+              <div class="mono" style="color: var(--acc)">
+                Institute activities
+              </div>
+            </div>
+            <div class="ia">
+              <div class="ii">
+                <div>
+                  <h3>Team Leader</h3>
+                  <div class="co">Video Documentation</div>
+                  <div class="sub">Digital marketing</div>
+                </div>
+                <span class="mono dt">15 July 2026</span>
+              </div>
+              <div class="ii">
+                <div>
+                  <h3>Team Leader</h3>
+                  <div class="co">
+                    Enterprise Network Design &amp; Implementation
+                  </div>
+                  <div class="sub">Institute-level networking project</div>
+                </div>
+                <span class="mono dt">8 July 2026</span>
+              </div>
+              <div class="ii">
+                <div>
+                  <h3>Participant</h3>
+                  <div class="co">ASSET Skills Competition</div>
+                  <div class="sub">ASSET Project, Ministry of Education</div>
+                </div>
+                <span class="mono dt">27 February 2025</span>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -407,7 +484,8 @@
                 infrastructure.
               </p>
               <div class="chips">
-                <span class="chip">Network Design</span
+                <span class="chip ac">Team Leader</span
+                ><span class="chip">Network Design</span
                 ><span class="chip">Implementation</span
                 ><span class="chip">Enterprise Networking</span>
               </div>
@@ -674,9 +752,51 @@
         </div>
       </section>
 
+      <div class="zone" id="tools">
+        <div class="wrap"><span class="mono">Tools &amp; extras</span></div>
+      </div>
+
+      <section id="terminal">
+        <div class="wrap">
+          <div class="eyebrow mono">08 Interactive terminal</div>
+          <h2 class="rv">Command line.</h2>
+          <div class="term rv" id="term">
+            <div class="tmh">
+              <i></i><i></i><i></i
+              ><span class="mono">MD. NAIM MAHMUD — terminal</span>
+            </div>
+            <div class="tmo" id="tmo" role="log" aria-live="polite"></div>
+            <div class="tmi">
+              <span class="tmp">[admin@NaimMahmud] &gt;</span
+              ><input
+                id="tmi"
+                type="text"
+                autocomplete="off"
+                autocapitalize="off"
+                autocorrect="off"
+                spellcheck="false"
+                aria-label="Terminal command"
+              />
+            </div>
+          </div>
+          <div class="tmc" id="tmc">
+            <button type="button" class="btn" data-c="help">help</button
+            ><button type="button" class="btn" data-c="about">about</button
+            ><button type="button" class="btn" data-c="skills">skills</button
+            ><button type="button" class="btn" data-c="projects">
+              projects</button
+            ><button type="button" class="btn" data-c="certs">certs</button
+            ><button type="button" class="btn" data-c="experience">
+              experience</button
+            ><button type="button" class="btn" data-c="contact">contact</button
+            ><button type="button" class="btn" data-c="resume">resume</button>
+          </div>
+        </div>
+      </section>
+
       <section id="analytics">
         <div class="wrap">
-          <div class="eyebrow mono">08 Capability analytics</div>
+          <div class="eyebrow mono">09 Capability analytics</div>
           <h2 class="rv">Skills overview.</h2>
           <p class="lead">Self-assessed on a 0–100 scale.</p>
           <div class="charts">
@@ -706,25 +826,42 @@
 
       <section id="live">
         <div class="wrap">
-          <div class="eyebrow mono">09 Live connection test</div>
+          <div class="eyebrow mono">10 Live connection test</div>
           <h2 class="rv">Live latency.</h2>
           <div class="ping rv">
             <div class="pg">
-              <div>
-                <span class="mono" style="color: var(--mute)"
-                  >Current latency</span
-                >
+              <div class="gcol">
+                <span class="mono lbl">Current latency</span>
                 <div class="big"><b id="pv">--</b><span>ms</span></div>
-                <span class="status mono"
-                  ><i class="dot"></i><span id="pt">Measuring…</span></span
-                >
+                <div class="scale">
+                  <div class="sbar"><i></i><i></i><i></i><i></i></div>
+                  <span class="mk" id="mk"></span>
+                  <div class="sl mono">
+                    <span style="left: 0; transform: none">0</span
+                    ><span style="left: 16.67%">50</span
+                    ><span style="left: 33.33%">100</span
+                    ><span style="left: 66.67%">200</span
+                    ><span style="right: 0; transform: none">300+</span>
+                  </div>
+                </div>
+                <div class="gst">
+                  <span class="status mono"
+                    ><i class="dot"></i><span id="pt">Measuring…</span></span
+                  >
+                </div>
               </div>
-              <div class="pstats">
-                <div><span class="mono">Min</span><b id="pmin">--</b></div>
-                <div><span class="mono">Avg</span><b id="pavg">--</b></div>
-                <div><span class="mono">Max</span><b id="pmax">--</b></div>
-                <div><span class="mono">Jitter</span><b id="pjit">--</b></div>
-                <div><span class="mono">Loss</span><b id="ploss">0%</b></div>
+              <div>
+                <div class="pstats">
+                  <div><span class="mono">Min</span><b id="pmin">--</b></div>
+                  <div><span class="mono">Avg</span><b id="pavg">--</b></div>
+                  <div><span class="mono">Max</span><b id="pmax">--</b></div>
+                  <div><span class="mono">Jitter</span><b id="pjit">--</b></div>
+                  <div><span class="mono">Loss</span><b id="ploss">0%</b></div>
+                </div>
+                <div class="pfit">
+                  <span class="mono">Suitable for</span>
+                  <div id="pft"></div>
+                </div>
               </div>
             </div>
             <canvas id="pc" aria-label="Latency graph"></canvas>
@@ -736,6 +873,26 @@
             reflects your connection plus the distance to the server. It is not
             an ICMP ping.
           </p>
+        </div>
+      </section>
+
+      <section id="subnet">
+        <div class="wrap">
+          <div class="eyebrow mono">11 Subnet calculator</div>
+          <h2 class="rv">IPv4 subnet calculator.</h2>
+          <div class="card sn rv">
+            <label class="mono" for="sn-in"
+              >IP address / prefix<input
+                id="sn-in"
+                type="text"
+                value="192.168.1.10/24"
+                spellcheck="false"
+                autocomplete="off"
+            /></label>
+            <p id="sn-err" class="sn-err" role="alert"></p>
+            <div id="sn-bits" aria-hidden="true"></div>
+            <div class="snr" id="sn-out"></div>
+          </div>
         </div>
       </section>
     </main>
